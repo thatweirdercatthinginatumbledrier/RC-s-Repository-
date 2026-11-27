@@ -17,8 +17,9 @@
  ‣ ㅤ <ins><i>BEN (aka BENDrowned)</i></ins> - I'M UR CODING GUYYYY!!!! 😎😎😎😎<br> + social protector guy!! Also! Neeo is my fave person, js next to Haku and<br> Jeff. <br>
  ‣ ㅤ <ins><i>Chris</i></ins> - Typically js woke up or tryna fall asleep, overwhelmed, non-verbal,<br> AND IF HIS PONY IS IN THE CAVE, PLEASE REFRAIN FROM PLACING LIGHTS UP <br>OUR ASSES OR SUM JEEZ!!!! (fragment???) <br>
  ‣ ㅤ <ins><i>EJ/Eyeless Jack</i></ins> - APPARENTLY THE GUY THAT BLASTS MUSIC IN THE MIDDLE <br>OF THE NIGHT WHEN THE NOISES GET TOO MUCH AND EVEN ANNOYING. Feel <br>free to give him obscure space facts as a icebreaker-!! Typically accompanying <br>Chris, he deals with sad emotions; feelings of insecurity and insignificance <br>but with a sassy spice such as blasting music, not being a regressor like Levi, <br>nor being as intense as Salmon. (Either he's a huge stress-eater or that's the <br>demon- -RC) If the songs feel self-deprecative it's probably sensitive hour. <br>
- ‣ ㅤ <ins><i>Hwi Dokgo/Manheuk/Bloody Painter oc</i></ins> - Isolator and caretaker of anything <br>currently giving hits to the system. Can be hostile to some outsiders that's <br>proven to make the conscious body feel harm or bad feelings. <br>(He also has other roles but we won't talk abt that js coz don't ask abt it <br>either unless I think you could handle that shit- -Reece)<br>
-‣ 
+<ins><i>Hwi Dokgo/Manheuk/Bloody Painter oc</i></ins> - Isolator and caretaker of anything <br>currently giving hits to the system. Can be hostile to some outsiders that's <br>proven to make the conscious body feel harm or bad feelings. <br>(He also has other roles but we won't talk abt that js coz don't ask abt it <br>either unless I think you could handle that shit- -Reece)<br>
+ ‣ ㅤ <ins><i>Salmon Marineau/Mackerel</i></ins> - Ask about why they're named this way and <br>you're dead. A facet, he holds our depressive states. Don't ask. Cuddles <br>are encouraged, INTERACTION? Interact with extreme caution, <br>we're not in the mood for just ANYONE or ANYTHING. Whatever we're <br>experiencing at that time MIGHT depend if interaction is EVEN worth the risk <br>unless we allow you to or we do it first. Typical indication: We listening to <br>TØP (Twenty Øne Pilots) consistently and not just at random. <br>May he find his way out of Dema.<br>
+ ‣ ㅤ 
 ‣
 ‣
 ‣ 
